@@ -1,0 +1,19 @@
+Instalar Python (se não tiver)
+https://www.python.org/downloads/
+
+git clone <https://github.com/NicolasPascoal/PyPaymentsFtv-api>
+entra na pasta colnada
+
+Criar ambiente virtual (venv)
+python3 -m venv env - linux
+python -m venv env - win
+
+Ativar o ambiente virtual
+source env/bin/activate - linux
+env\Scripts\Activate - win
+
+Instalar dependências do projeto
+pip install -r requirements.txt
+
+rodar o projeto com o ambiente ativo:
+python run.py

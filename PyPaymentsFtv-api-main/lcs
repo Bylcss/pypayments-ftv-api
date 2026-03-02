@@ -1,0 +1,113 @@
+Frontend – FTV Gonzaga
+
+Conceitos importantes
+========Plano========
+
+Define o tipo de treino e o valor mensal.
+
+Exemplos:
+
+personal
+grupo2x
+grupo3x
+
+Cada plano tem:
+
+*id
+*nome
+*valor
+
+========Praticante========
+
+Pessoa que treina na academia.
+
+Cada praticante está associado a:Praticante
+
+Pessoa que treina na academia.
+
+Cada praticante está associado a:
+
+*um plano
+*vários pagamentos ao longo do tempo
+
+
+========Pagamento========
+
+Registro financeiro mensal de um praticante.
+
+O pagamento:
+
+não recebe valor direto do frontend
+recebe apenas o plano_id
+o backend busca o valor do plano automaticamente
+
+
+================
+
+endpoints
+sempre antes das rotas que vou te passar precisa ter esse endereço: http://127.0.0.1:5000
+exemplo: http://127.0.0.1:5000/add/pagamentos
+e quando tiver <int:qualquer coisa> é para voce colocar o id doq vc ta puxando
+exemplo: /praticantes/<int:praticante_id>/pagamentos = /praticantes/2/pagamentos
+
+
+
+pagamentos{
+    adicionar um pagamento
+    /add/pagamentos, methods 'POST'
+
+    ver pagamentos vencidos
+    /pagamentos/vencidos, method 'GET'
+
+    ver pagamento de participante
+    /praticantes/<int:praticante_id>/pagamentos, method 'GET'
+
+    **Preciso criar algumas rotas aqui ainda**
+}
+planos{
+    add pagamento
+    /add/planos, methods 'POST'
+
+    ver todos planos
+    /planos, method 'GET'
+
+    ver um plano especifico
+    /planos/<int:plano_id>, method 'GET'
+
+    fazer alteração em um plano
+    /planos/<int:plano_id>, mas method 'PUT'
+
+    deletar um plano
+    /planos/<int:plano_id>, method 'DELETE'
+}
+praticantes{
+    ver todos praticantes
+    /praticantes, method 'GET'
+
+    ver um praticiantes especifico 
+    /praticantes/<int:praticante_id>, method 'GET'
+
+    adicionar um praticante
+    add/praticante, methods 'POST'
+
+    deletar praticante
+    /praticantes/<int:praticante_id>, method 'DELETE'
+}
+
+============================================================
+
+
+QUAIS TELAS FAZER
+Primeira coisa, voce tem que lembrar que é um sistema, não um site, precisa ser mais funcional e "fácil" doq lindissimo
+
+
+quero uma tela inicial
+com a logo deles e algo como "sistema de controle de pagamentos do ftv gonzaga" qualquer porra assim
+ 
+e ai quero que os botões de cadastrar praticante, plano e pagamento levem obviamente para outra tela, quero que seja intuitivo
+
+e quero que seja responsivo, pq é qse ctz q eles vão usar pelo celular
+
+
+é isso que tenho de ideia de design, não sou muito bom com telas.
+agr é ctg
